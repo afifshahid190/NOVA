@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Личный кабинет NOVA — профиль, заказы и настройки аккаунта.">
+  <title>Личный кабинет — NOVA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/account.js" defer></script>
+</head>
+<body class="account-page">
+  <div class="promo">NOVA — ОДЕЖДА ДЛЯ ТВОЕГО РИТМА <span>·</span> ТВОЙ ЛИЧНЫЙ ПРОСТРАНСТВО</div>
+  <header class="header account-header">
+    <a class="header__logo" href="index.html" aria-label="NOVA — главная">NOVA<span>.</span></a>
+    <nav class="account-nav" aria-label="Основная навигация">
+      <a href="catalog.html">Каталог</a>
+      <a href="cart.html">Корзина</a>
+    </nav>
+    <button class="text-button account-logout" id="logout" type="button">Выйти <span aria-hidden="true">↗</span></button>
+  </header>
+
+  <main class="account-main">
+    <div class="account-intro">
+      <p class="eyebrow">NOVA / ЛИЧНЫЙ КАБИНЕТ</p>
+      <div class="account-intro__row">
+        <div>
+          <h1>Твоё <em>пространство.</em></h1>
+          <p id="welcome" class="account-welcome" aria-live="polite">Загружаем твой профиль…</p>
+        </div>
+        <div class="account-avatar" id="account-avatar" aria-hidden="true">N</div>
+      </div>
+      <p id="profile-status" class="account-status" role="status">Подключаемся к аккаунту…</p>
+    </div>
+
+    <div class="account-grid">
+      <section class="account-panel account-panel--profile">
+        <div class="account-panel__heading">
+          <div><p class="eyebrow">01 / ТВОИ ДАННЫЕ</p><h2>Профиль</h2></div>
+          <span class="account-panel__icon" aria-hidden="true">↗</span>
+        </div>
+        <p class="account-panel__desc">Здесь можно проверить и обновить контактную информацию.</p>
+        <form id="profile-form" class="account-form">
+          <label>Имя<input name="name" autocomplete="name" required minlength="2" placeholder="Твоё имя"></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required placeholder="name@example.com"></label>
+          <label>Телефон<input name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__"></label>
+          <button class="button button--dark" type="submit">Сохранить изменения <span aria-hidden="true">↗</span></button>
+        </form>
+      </section>
+
+      <section class="account-panel">
+        <div class="account-panel__heading">
+          <div><p class="eyebrow">02 / БЕЗОПАСНОСТЬ</p><h2>Смена пароля</h2></div>
+          <span class="account-panel__icon" aria-hidden="true">⌑</span>
+        </div>
+        <p class="account-panel__desc">Используй новый надёжный пароль длиной не менее 8 символов.</p>
+        <form id="password-form" class="account-form">
+          <label>Старый пароль<input name="old_password" type="password" autocomplete="current-password" required placeholder="Текущий пароль"></label>
+          <label>Новый пароль<input name="new_password" type="password" autocomplete="new-password" minlength="8" required placeholder="Не менее 8 символов"></label>
+          <button class="button button--dark" type="submit">Обновить пароль <span aria-hidden="true">↗</span></button>
+        </form>
+      </section>
+
+      <section class="account-panel">
+        <div class="account-panel__heading">
+          <div><p class="eyebrow">03 / МЫ НА СВЯЗИ</p><h2>Обратная связь</h2></div>
+          <span class="account-panel__icon" aria-hidden="true">✳</span>
+        </div>
+        <p class="account-panel__desc">Есть вопрос или идея? Напиши нам — мы будем рады помочь.</p>
+        <form id="feedback-form" class="account-form">
+          <label>Тема<input name="subject" required minlength="2" placeholder="О чём хочешь рассказать?"></label>
+          <label>Сообщение<textarea name="message" required minlength="10" rows="4" placeholder="Напиши сообщение…"></textarea></label>
+          <label>Оценка<select name="rating"><option value="">Без оценки</option><option value="5">5 — отлично</option><option value="4">4 — хорошо</option><option value="3">3 — нормально</option><option value="2">2 — есть вопросы</option><option value="1">1 — плохо</option></select></label>
+          <button class="button button--dark" type="submit">Отправить сообщение <span aria-hidden="true">↗</span></button>
+        </form>
+      </section>
+
+      <section class="account-panel">
+        <div class="account-panel__heading">
+          <div><p class="eyebrow">04 / ИСТОРИЯ</p><h2>Мои обращения</h2></div>
+          <span class="account-panel__icon" aria-hidden="true">◎</span>
+        </div>
+        <div id="feedback-list" class="account-list">Загружаем обращения…</div>
+      </section>
+
+      <section class="account-panel">
+        <div class="account-panel__heading">
+          <div><p class="eyebrow">05 / АКТИВНОСТЬ</p><h2>Последние действия</h2></div>
+          <span class="account-panel__icon" aria-hidden="true">↝</span>
+        </div>
+        <div id="actions-list" class="account-list">Загружаем историю…</div>
+        <a id="admin-link" class="account-admin-link" hidden href="admin.html">Открыть админ-панель →</a>
+      </section>
+
+      <section class="account-panel account-panel--cart">
+        <div class="account-panel__heading">
+          <div><p class="eyebrow">06 / ПОКУПКИ</p><h2>Твоя корзина</h2></div>
+          <span class="account-panel__icon" aria-hidden="true">＋</span>
+        </div>
+        <p class="account-panel__desc">Продолжай выбирать вещи или вернись к уже добавленным товарам.</p>
+        <a class="button button--dark" href="cart.html">Перейти в корзину <span aria-hidden="true">↗</span></a>
+      </section>
+    </div>
+    <p class="account-footnote">ТВОЙ СТИЛЬ. ТВОЙ РИТМ. ТВОЯ NOVA.</p>
+  </main>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

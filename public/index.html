@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NOVA — современная одежда на каждый день. Новые коллекции, базовые вещи и аксессуары.">
+  <title>NOVA — интернет-магазин одежды</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js?v=2" defer></script>
+</head>
+<body>
+  <div class="promo">Бесплатная доставка при заказе от 5 000 ₽ <span>·</span> Новая коллекция уже здесь</div>
+  <header class="header">
+    <a class="header__logo" href="index.html" aria-label="NOVA — главная">NOVA<span>.</span></a>
+    <button class="header__burger burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+      <span class="burger__line"></span><span class="burger__line"></span><span class="burger__line"></span>
+    </button>
+    <nav class="header__nav nav" id="main-nav">
+      <ul class="nav__list">
+        <li class="nav__item"><a class="nav__link nav__link--active" href="index.html">Главная</a></li>
+        <li class="nav__item"><a class="nav__link" href="catalog.html">Каталог</a></li>
+        <li class="nav__item"><a class="nav__link" href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+    <div class="header__actions">
+      <button class="text-button" type="button" data-open-modal="login-modal">Войти</button>
+      <a class="header__cart" href="cart.html" aria-label="Корзина">Корзина <span class="cart-count">0</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">КОЛЛЕКЦИЯ ОСЕНЬ / ЗИМА 2026</p>
+        <h1>Стиль начинается<br>с <em>тебя.</em></h1>
+        <p class="hero__text">Одежда, в которой комфортно быть собой. Продуманные силуэты, приятные материалы и детали, которые имеют значение.</p>
+        <a class="button button--dark" href="catalog.html">Смотреть коллекцию <span>↗</span></a>
+      </div>
+      <div class="hero__visual"><img class="hero__photo" src="images/coat.jpg" alt="Модель в пальто NOVA">
+        <div class="hero__tag">NEW<br>SEASON</div>
+        <div class="hero__caption">LESS, BUT<br>BETTER.</div>
+      </div>
+    </section>
+
+    <section class="nova-slider" aria-label="Актуальная коллекция">
+      <div class="nova-slide is-active"><img src="images/coat.jpg" alt="Пальто из коллекции NOVA"><div class="nova-slide__caption"><span>01 / NEW SEASON</span><h2>Осень начинается<br><em>с NOVA</em></h2><a class="button button--light" href="catalog.html">Открыть коллекцию ↗</a></div></div>
+      <div class="nova-slide"><img src="images/dress.jpg" alt="Платье из новой коллекции"><div class="nova-slide__caption"><span>02 / EVERYDAY STYLE</span><h2>Твой стиль.<br><em>Твои правила.</em></h2><a class="button button--light" href="catalog.html#women">Женская коллекция ↗</a></div></div>
+      <div class="nova-slide"><img src="images/jacket.jpg" alt="Куртка из мужской коллекции"><div class="nova-slide__caption"><span>03 / DETAILS MATTER</span><h2>Больше характера<br><em>в деталях</em></h2><a class="button button--light" href="catalog.html#men">Мужская коллекция ↗</a></div></div>
+      <button class="nova-slider__prev" type="button" aria-label="Предыдущий слайд">‹</button><button class="nova-slider__next" type="button" aria-label="Следующий слайд">›</button>
+      <div class="nova-slider__dots"><button aria-label="Слайд 1" class="is-active"></button><button aria-label="Слайд 2"></button><button aria-label="Слайд 3"></button></div>
+    </section>
+
+    <section class="section categories-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">ВЫБИРАЙ СВОЁ</p><h2>Категории</h2></div>
+        <a class="arrow-link" href="catalog.html">Весь каталог ↗</a>
+      </div>
+      <div class="category-grid">
+        <a class="category-card category-card--women" href="catalog.html#women"><img class="category-photo" src="images/dress.jpg" alt="Женская коллекция NOVA" loading="lazy"><span>01 / WOMEN</span><h3>Женская<br>одежда</h3><b>Смотреть ↗</b></a>
+        <a class="category-card category-card--men" href="catalog.html#men"><img class="category-photo" src="images/jacket.jpg" alt="Мужская коллекция NOVA" loading="lazy"><span>02 / MEN</span><h3>Мужская<br>одежда</h3><b>Смотреть ↗</b></a>
+        <a class="category-card category-card--accessories" href="catalog.html#accessories"><img class="category-photo" src="images/bag.jpg" alt="Аксессуары NOVA" loading="lazy"><span>03 / DETAILS</span><h3>Аксессуары</h3><b>Смотреть ↗</b></a>
+      </div>
+    </section>
+
+    <section class="section products-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">ВЫБОР КОМАНДЫ NOVA</p><h2>Популярное сейчас</h2></div>
+        <a class="arrow-link" href="catalog.html">Все товары ↗</a>
+      </div>
+      <div class="product-grid product-grid--four">
+        <article class="product-card">
+          <a href="catalog.html" class="product-card__image image--coat" aria-label="Перейти к каталогу"><img src="images/coat.jpg" alt="Пальто Urban" loading="lazy"><span class="product-label">ХИТ</span></a>
+          <div class="product-card__info"><div><h3>Пальто Urban</h3><p>Шерсть · Графит</p></div><strong>12 900 ₽</strong></div>
+          <button class="button button--outline add-to-cart" data-id="coat" data-name="Пальто Urban" data-price="12900">В корзину</button>
+        </article>
+        <article class="product-card">
+          <a href="catalog.html" class="product-card__image image--shirt" aria-label="Перейти к каталогу"><img src="images/shirt.jpg" alt="Рубашка Soft" loading="lazy"></a>
+          <div class="product-card__info"><div><h3>Рубашка Soft</h3><p>Хлопок · Молочный</p></div><strong>4 200 ₽</strong></div>
+          <button class="button button--outline add-to-cart" data-id="shirt" data-name="Рубашка Soft" data-price="4200">В корзину</button>
+        </article>
+        <article class="product-card">
+          <a href="catalog.html" class="product-card__image image--hoodie" aria-label="Перейти к каталогу"><img src="images/hoodie.jpg" alt="Худи Basic" loading="lazy"><span class="product-label product-label--new">NEW</span></a>
+          <div class="product-card__info"><div><h3>Худи Basic</h3><p>Хлопок · Серый</p></div><strong>5 600 ₽</strong></div>
+          <button class="button button--outline add-to-cart" data-id="hoodie" data-name="Худи Basic" data-price="5600">В корзину</button>
+        </article>
+        <article class="product-card">
+          <a href="catalog.html" class="product-card__image image--bag" aria-label="Перейти к каталогу"><img src="images/bag.jpg" alt="Сумка Daily" loading="lazy"></a>
+          <div class="product-card__info"><div><h3>Сумка Daily</h3><p>Эко-кожа · Чёрный</p></div><strong>3 900 ₽</strong></div>
+          <button class="button button--outline add-to-cart" data-id="bag" data-name="Сумка Daily" data-price="3900">В корзину</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-strip">
+      <p class="eyebrow">НАША ФИЛОСОФИЯ</p>
+      <h2>Меньше случайных вещей.<br><em>Больше твоего стиля.</em></h2>
+      <p>Мы создаём коллекции, которые легко сочетать между собой. Качество, универсальность и внимание к деталям — основа NOVA.</p>
+      <a class="button button--light" href="catalog.html">Найти свой образ ↗</a>
+    </section>
+
+    <section class="section benefits">
+      <div class="benefit"><span>01</span><h3>Качество в деталях</h3><p>Отбираем материалы и проверяем каждую вещь.</p></div>
+      <div class="benefit"><span>02</span><h3>Быстрая доставка</h3><p>Доставляем заказы по всей России.</p></div>
+      <div class="benefit"><span>03</span><h3>Лёгкий возврат</h3><p>14 дней на обмен или возврат покупки.</p></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__top"><a class="footer__logo" href="index.html">NOVA<span>.</span></a><p>Одежда для твоего ритма.</p><div class="footer__links"><a href="catalog.html">Каталог</a><a href="contacts.html">Контакты</a><a href="cart.html">Корзина</a><a href="privacy.html" target="_blank" rel="noopener">Конфиденциальность</a></div></div>
+    <div class="footer__bottom"><span>© 2026 NOVA. Учебный проект.</span><span>Instagram · VK · Telegram</span><a href="mailto:hello@nova-shop.ru">hello@nova-shop.ru</a></div>
+  </footer>
+
+  <div class="modal" id="login-modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <section class="modal__panel auth-panel" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+      <button class="modal__close" type="button" data-close-modal aria-label="Закрыть">×</button>
+      <p class="eyebrow">ЛИЧНЫЙ КАБИНЕТ</p>
+      <div class="auth-tabs" role="tablist" aria-label="Авторизация">
+        <button class="auth-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="auth-login" data-auth-tab="login">Войти</button>
+        <button class="auth-tab" type="button" role="tab" aria-selected="false" aria-controls="auth-register" data-auth-tab="register">Регистрация</button>
+      </div>
+      <div class="auth-pane is-active" id="auth-login" role="tabpanel">
+        <h2 id="auth-title">Вход</h2>
+        <form class="form" action="#" method="post" data-demo-form>
+          <label for="login-email">Email *</label>
+          <input id="login-email" name="email" type="email" autocomplete="username" required placeholder="name@example.com">
+          <label for="login-password">Пароль *</label>
+          <input id="login-password" name="password" type="password" autocomplete="current-password" required minlength="8" placeholder="Не менее 8 символов">
+          <label class="checkbox"><input type="checkbox" name="remember"> Запомнить меня</label>
+          <button class="button button--dark button--full" type="submit">Войти</button>
+          <p class="form__note">Демонстрационная форма: данные никуда не отправляются.</p>
+        </form>
+      </div>
+      <div class="auth-pane" id="auth-register" role="tabpanel" hidden>
+        <h2>Регистрация</h2>
+        <form class="form" action="#" method="post" data-auth-register-form>
+          <label for="auth-reg-name">Имя пользователя *</label>
+          <input id="auth-reg-name" name="username" type="text" required minlength="3" autocomplete="name" placeholder="Минимум 3 символа">
+          <label for="auth-reg-email">Email *</label>
+          <input id="auth-reg-email" name="email" type="email" required autocomplete="email" placeholder="name@example.com">
+          <label for="auth-reg-phone">Телефон *</label>
+          <input id="auth-reg-phone" name="phone" type="tel" value="+7" required autocomplete="tel" inputmode="tel" pattern="\\+7[0-9 ()-]{10,18}" title="Введите номер в формате +7XXXXXXXXXX" placeholder="+7 (___) ___-__-__">
+          <label for="auth-reg-password">Пароль *</label>
+          <input id="auth-reg-password" name="password" type="password" required minlength="8" autocomplete="new-password" placeholder="Минимум 8 символов">
+          <label for="auth-reg-confirm">Повторите пароль *</label>
+          <input id="auth-reg-confirm" name="password_confirm" type="password" required minlength="8" autocomplete="new-password" placeholder="Повторите пароль">
+          <label class="checkbox"><input type="checkbox" name="terms" required>
+            Я даю <a href="privacy.html#personal-data" target="_blank" rel="noopener">согласие на обработку персональных данных</a>
+            и принимаю <a href="privacy.html#privacy" target="_blank" rel="noopener">Политику конфиденциальности</a> *
+          </label>
+          <button class="button button--dark button--full" type="submit">Создать аккаунт</button>
+          <p class="form__note">Демонстрационная регистрация: аккаунт не сохраняется на сервере.</p>
+        </form>
+      </div>
+    </section>
+  </div>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

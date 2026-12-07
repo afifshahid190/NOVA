@@ -1,0 +1,6 @@
+const {z}=require('zod');
+const registerSchema=z.object({name:z.string().trim().min(2).max(80),email:z.string().trim().email(),phone:z.string().max(30).optional().default(''),password:z.string().min(8).max(128),confirm_password:z.string().min(8)}).refine(d=>d.password===d.confirm_password,{message:'Пароли не совпадают',path:['confirm_password']});
+const loginSchema=z.object({email:z.string().email(),password:z.string().min(8)});
+const feedbackSchema=z.object({subject:z.string().trim().min(2).max(120),message:z.string().trim().min(10).max(5000),rating:z.coerce.number().int().min(1).max(5).optional(),name:z.string().optional(),email:z.string().email().optional(),phone:z.string().optional(),privacy:z.string().optional()});
+const productSchema=z.object({name:z.string().trim().min(2),alias:z.string().trim().min(2),short_description:z.string().optional().default(''),description:z.string().optional().default(''),price:z.coerce.number().min(0),image:z.string().optional().default('images/coat.jpg'),available:z.coerce.boolean().optional().default(true),category:z.enum(['women','men','accessories']),meta_keywords:z.string().optional().default(''),meta_description:z.string().optional().default(''),meta_title:z.string().optional().default('')});
+module.exports={registerSchema,loginSchema,feedbackSchema,productSchema};
